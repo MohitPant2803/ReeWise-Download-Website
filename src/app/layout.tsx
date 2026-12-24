@@ -3,7 +3,7 @@ import "./globals.css";
 import { PHProvider } from "./providers";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://reewise-download-website.vercel.app"),
+  metadataBase: new URL("https://ree-wise-download-website.vercel.app"),
   title: "ReeWise — Calm Revision",
   description: "Stop restarting. Start revisiting. ReeWise is a calm, scrollable revision app to make placement & internship prep feel lighter.",
   keywords: ["ReeWise", "Placement Prep", "Internship Prep", "DSA Reels", "Calm Revision", "Active Recall"],
@@ -19,7 +19,7 @@ export const metadata: Metadata = {
     title: "ReeWise — Calm Revision",
     description: "Stop restarting. Start revisiting. ReeWise is a calm, scrollable revision app to make placement & internship prep feel lighter.",
     type: "website",
-    url: "https://reewise-download-website.vercel.app",
+    url: "https://ree-wise-download-website.vercel.app",
     siteName: "ReeWise",
     images: [
       {
