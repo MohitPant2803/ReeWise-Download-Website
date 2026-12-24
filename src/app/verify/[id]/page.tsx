@@ -71,6 +71,17 @@ const CERTIFICATES_DB: Record<string, CertificateData> = {
     issueDate: "28 August 2026",
     issuedBy: "Mohit",
     issuedByTitle: "Founder, ReeWise"
+  },
+  "RW-INT-2026-006": {
+    id: "RW-INT-2026-006",
+    name: "Daniyal Khan",
+    org: "ReeWise",
+    role: "Software Development Intern",
+    duration: "1 May 2026 – 1 July 2026",
+    status: "Verified",
+    issueDate: "24 December 2026",
+    issuedBy: "Mohit",
+    issuedByTitle: "Founder, ReeWise"
   }
 };
 
